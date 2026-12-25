@@ -11,9 +11,9 @@ gallery page.
 | # | Folder | Business | Category | Layout | Pages |
 |---|--------|----------|----------|--------|-------|
 | 1 | `01-restaurant-al-nakhla/` | Al Nakhla Restaurant | Restaurant | A | 1 |
-| 2 | `02-cafe-rawan/` | Rawan Cafe | Cafe | B | 1 |
-| 3 | `03-dental-yasmin/` | Yasmin Dental Clinic | Dental Clinic | A | 1 |
-| 4 | `04-derma-nour/` | Nour Dermatology Clinic | Dermatology Clinic | B | 1 |
+| 2 | `02-cafe-almidan/` | Al Midan Cafe | Cafe | B | 1 |
+| 3 | `03-dental-alamal/` | Al Amal Dental Clinic | Dental Clinic | A | 1 |
+| 4 | `04-derma-alshifa/` | Al Shifa Dermatology Clinic | Dermatology Clinic | B | 1 |
 | 5 | `05-pharmacy-alhayat/` | Al Hayat Pharmacy | Pharmacy | H | 1 |
 | 6 | `06-gym-erada/` | Erada Fitness Club | Gym | C | 1 |
 | 7 | `07-training-midad/` | Midad Training Center | Training Center | C | 3 |
@@ -29,10 +29,10 @@ gallery page.
 | 17 | `17-workshop-fixplus/` | Fix Plus Workshop | Repair Workshop | H | 1 |
 | 18 | `18-lab-alshifa/` | Al Shifa Medical Lab | Medical Lab | D | 1 |
 | 19 | `19-salon-lamsa/` | Lamsa Salon | Hair Salon | B | 1 |
-| 20 | `20-sweets-shahd/` | Shahd Sweets | Sweets Shop | G | 1 |
+| 20 | `20-sweets-alhelw/` | Al Helw Sweets | Sweets Shop | G | 1 |
 | 21 | `21-accounting-hesab/` | Hesab Accounting Office | Accounting Office | F | 1 |
 | 22 | `22-transport-tarhal/` | Tarhal Transport | Moving Company | C | 1 |
-| 23 | `23-kidspark-marah/` | Marah Kids Park | Kids Play Park | G | 1 |
+| 23 | `23-kidspark-alsaada/` | Al Saada Kids Park | Kids Play Park | G | 1 |
 | 24 | `24-bakery-khobz-w-malh/` | Khobz w Malh Bakery | Bakery | F | 1 |
 
 ## Notes
