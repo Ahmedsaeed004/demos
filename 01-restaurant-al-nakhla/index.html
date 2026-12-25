@@ -1,141 +1,343 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>مطعم النخلة — مشويات ومأكولات شرقية</title>
-<meta name="description" content="مشويات على الفحم وأطباق شرقية بيتية، في مكان هادي يجمع العيلة وأصحابك.">
-<meta name="robots" content="noindex">
-<meta property="og:title" content="مطعم النخلة — مشويات ومأكولات شرقية"><meta property="og:description" content="مشويات على الفحم وأطباق شرقية بيتية، في مكان هادي يجمع العيلة وأصحابك.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
-<style>:root{--bg:#FFFBF5;--surface:#F6EADA;--ink:#2B1B12;--muted:#6B5544;--primary:#B03A2E;--accent:#E1A93B;--line:#E8D8C3;--head:'Cairo',system-ui,sans-serif;--body:'Almarai',system-ui,sans-serif;--r:18px}
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.85;overflow-x:hidden}
-h1,h2,h3,h4{font-family:var(--head);font-weight:800;line-height:1.32;margin:0}
-p{margin:0}
-a{color:inherit;text-decoration:none}
-ul,ol{list-style:none;margin:0;padding:0}
-svg{display:block}
-.wrap{width:min(1140px,90%);margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.92rem 1.5rem;border-radius:999px;font-weight:700;font-size:.94rem;border:1.5px solid transparent;line-height:1;transition:transform .18s ease,opacity .18s ease}
-.btn:hover{transform:translateY(-2px)}
-.btn .ic{width:18px;height:18px}
-.btn-p{background:var(--primary);color:#fff}
-.btn-o{border-color:var(--line);color:var(--ink);background:transparent}
-.sec{padding:clamp(2.6rem,5.6vw,4.3rem) 0}
-.h2{font-size:clamp(1.55rem,4.2vw,2.35rem)}
-.sub{color:var(--muted);font-size:1rem;max-width:62ch}
-.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:700;color:var(--primary)}
-.eyebrow::before{content:"";width:24px;height:2px;background:var(--accent);flex:0 0 auto}
-.sec-head{display:flex;flex-direction:column;gap:.65rem;margin-bottom:2rem}
-.sec-head.center{align-items:center;text-align:center}
-.sec-head.center .sub{margin-inline:auto}
-.demo{font-size:.76rem;color:var(--muted)}
-.page-head{padding:clamp(1.8rem,4vw,2.8rem) 0 clamp(1.2rem,3vw,2rem);border-bottom:1px solid var(--line)}
-.page-head h1{font-size:clamp(1.6rem,4.8vw,2.5rem)}
-.page-head .sub{margin-top:.6rem}
-.ic{width:24px;height:24px}
-/* services */
-.svc-cards{display:grid;gap:.9rem;grid-template-columns:1fr}
-@media(min-width:620px){.svc-cards{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:960px){.svc-cards{grid-template-columns:repeat(3,1fr)}}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r,18px);padding:1.45rem}
-.card .ic{width:32px;height:32px;color:var(--primary);margin-bottom:.85rem}
-.card h3{font-size:1.04rem;margin-bottom:.3rem}
-.card p{color:var(--muted);font-size:.9rem;line-height:1.75}
-.svc-rows{border-top:1px solid var(--line)}
-.svc-rows li{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;padding:1.25rem 0;border-bottom:1px solid var(--line)}
-.svc-rows .num{font-family:var(--head);font-size:.85rem;font-weight:700;color:var(--accent);padding-top:.2rem}
-.svc-rows h3{font-size:1.08rem;margin-bottom:.2rem}
-.svc-rows p{color:var(--muted);font-size:.92rem}
-/* features */
-.feat-chips{display:grid;gap:.7rem}
-@media(min-width:700px){.feat-chips{grid-template-columns:repeat(2,1fr)}}
-.feat-chips li{display:flex;gap:.75rem;align-items:flex-start;padding:1rem 1.1rem;background:var(--surface);border-radius:14px;border:1px solid var(--line)}
-.feat-chips .ic{width:20px;height:20px;color:var(--primary);flex:0 0 auto;margin-top:.35rem}
-.feat-chips b{display:block;font-family:var(--head);font-size:.98rem}
-.feat-chips span{font-size:.86rem;color:var(--muted);line-height:1.7}
-/* gallery */
-.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
-@media(min-width:820px){.gal{grid-template-columns:repeat(3,1fr)}}
-.tile{position:relative;aspect-ratio:1/1;border-radius:18px;overflow:hidden;display:flex;align-items:flex-end;padding:1rem;color:#fff}
-.tile::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.22) 1px,transparent 1px);background-size:13px 13px;opacity:.5}
-.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.62),rgba(0,0,0,.05) 65%)}
-.tile .ic{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:66px;height:66px;color:#fff;opacity:.3;z-index:1}
-.tile b{position:relative;z-index:2;font-family:var(--head);font-size:.95rem;line-height:1.4;text-shadow:0 1px 8px rgba(0,0,0,.35)}
-/* testimonials */
-.testi{display:grid;gap:1rem}
-@media(min-width:800px){.testi{grid-template-columns:repeat(3,1fr)}}
-.quote{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:1.4rem}
-.quote p{font-size:.95rem;line-height:1.85}
-.quote .who{display:flex;align-items:center;gap:.6rem;margin-top:1rem}
-.quote .av{width:34px;height:34px;border-radius:50%;background:var(--primary);color:#fff;display:grid;place-items:center;font-family:var(--head);font-size:.85rem;font-weight:700}
-.quote b{display:block;font-size:.86rem;font-family:var(--head)}
-.quote small{color:var(--muted);font-size:.75rem}
-/* contact */
-.contact-grid{display:grid;gap:2rem}
-@media(min-width:880px){.contact-grid{grid-template-columns:1fr .85fr;gap:3rem;align-items:start}}
-.cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
-.info{display:grid;gap:.9rem}
-.info li{display:flex;gap:.85rem;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:.95rem 1.1rem;font-size:.92rem}
-.info .ic{width:20px;height:20px;color:var(--primary);flex:0 0 auto;margin-top:.3rem}
-.info b{display:block;font-family:var(--head);font-size:.88rem}
-.info span{color:var(--muted);font-size:.88rem}
-/* float whatsapp */
-.float{position:fixed;inset-inline-end:14px;bottom:14px;z-index:90;display:flex;flex-direction:column;align-items:center;gap:5px}
-.float a{width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 26px rgba(0,0,0,.28)}
-.float a .ic{width:28px;height:28px;color:#fff}
-.float b{font-size:.58rem;font-weight:700;background:var(--surface);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 7px;font-family:var(--body)}
-/* footer */
-.ftr{border-top:1px solid var(--line);padding:2.5rem 0 5rem;margin-top:2rem}
-.ftr-in{display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:space-between;align-items:center;margin-bottom:1.5rem}
-.ftr nav{display:flex;flex-wrap:wrap;gap:1rem;font-size:.88rem;color:var(--muted);font-weight:600}
-.ftr nav a:hover{color:var(--ink)}
-
-.hdr{position:sticky;top:0;z-index:70;background:var(--bg);border-bottom:1px solid var(--line)}
-.hdr-in{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.8rem 0;position:relative}
-.brand{display:flex;align-items:center;gap:.65rem;min-width:0}
-.brand-mark{width:44px;height:44px;border-radius:14px;background:var(--primary);color:#fff;display:grid;place-items:center;flex:0 0 auto}
-.brand-mark .ic{width:24px;height:24px}
-.brand-txt{min-width:0}
-.brand-txt strong{display:block;font-family:var(--head);font-size:1rem;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.brand-txt small{display:block;color:var(--muted);font-size:.7rem;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.nav{display:none;gap:1.4rem;font-size:.93rem;font-weight:600}
-.nav a{color:var(--muted)}
-.nav a.on,.nav a:hover{color:var(--ink)}
-.hdr-cta{padding:.66rem 1rem;font-size:.83rem}
-.menu{display:block;position:relative}
-.menu summary{list-style:none;cursor:pointer;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;color:var(--ink)}
-.menu summary::-webkit-details-marker{display:none}
-.menu-panel{position:absolute;inset-inline-end:0;top:calc(100% + 8px);min-width:210px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:.5rem;display:grid;box-shadow:0 18px 40px rgba(0,0,0,.14);z-index:5}
-.menu-panel a{padding:.6rem .8rem;border-radius:10px;font-weight:600;font-size:.92rem}
-.menu-panel a:hover{background:var(--surface)}
-@media(min-width:900px){.nav{display:flex}.menu{display:none}}
-@media(max-width:520px){.hdr-cta span{display:none}.hdr-cta{padding:.66rem .8rem}}
-
-.hero{padding:clamp(1.6rem,4vw,3.4rem) 0 clamp(1.6rem,3vw,2.6rem)}
-.hero-grid{display:grid;gap:1.8rem}
-@media(min-width:900px){.hero-grid{grid-template-columns:1.02fr .98fr;align-items:center;gap:3rem}}
-.hero h1{font-size:clamp(1.95rem,6vw,3.4rem);letter-spacing:-.02em}
-.hero .lead{margin-top:1rem;color:var(--muted);font-size:1.04rem;max-width:46ch}
-.hero .eyebrow{margin-bottom:.9rem}
-.hero-art{width:100%;aspect-ratio:4/3.5;border-radius:26px;background:var(--surface);border:1px solid var(--line)}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.2rem;border-top:1px solid var(--line);padding-top:1.3rem}
-.stats b{display:block;font-family:var(--head);font-size:1.3rem;line-height:1.3}
-.stats span{font-size:.78rem;color:var(--muted)}
-.about-grid{display:grid;gap:1.8rem}
-@media(min-width:900px){.about-grid{grid-template-columns:1.15fr .85fr;gap:3rem;align-items:start}}
-.about-txt{color:var(--muted);margin-top:.9rem;font-size:1.02rem}
-.about-list{display:grid;gap:.6rem;align-content:start}
-.about-list li{display:flex;gap:.6rem;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;font-weight:600;font-size:.9rem}
-.about-list .ic{width:18px;height:18px;color:var(--primary);flex:0 0 auto}
-.gal-note{margin-top:1rem;font-size:.8rem;color:var(--muted)}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مطعم النخلة — مشويات على الفحم، المنصورة</title>
+<meta name="description" content="مطعم النخلة: مشويات على الفحم وأطباق شرقية بيتية في المنصورة. جلسة عائلية هادية، تحضير يومي، وحجز على واتساب. موقع تجريبي للعرض.">
+<meta name="theme-color" content="#16100C">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="lay-A">
-<header class="hdr"><div class="wrap hdr-in"><a class="brand" href="index.html"><span class="brand-mark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v7a2 2 0 004 0V3M10 10v11M17 3c-1.4 1.6-2 3.2-2 5.2s.6 3.2 2 4.3V21"/></svg></span><span class="brand-txt"><strong>مطعم النخلة</strong><small>مشويات ومأكولات شرقية</small></span></a><nav class="nav"><a href="index.html" class="on">الرئيسية</a><a href="#services">خدماتنا</a><a href="#about">عننا</a><a href="#contact">تواصل</a></nav><a class="btn btn-p hdr-cta" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%86%D8%AE%D9%84%D8%A9" target="_blank" rel="noopener" aria-label="واتساب (رقم ديمو)"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6A8.5 8.5 0 016.9 19L3.5 20l1.1-3.4A8.5 8.5 0 1120.5 11.6z"/><path d="M9 9.4c0 3 2.5 5.5 5.5 5.5"/></svg><span>واتساب</span></a><details class="menu"><summary aria-label="القائمة"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="menu-panel"><a href="index.html" class="on">الرئيسية</a><a href="#services">خدماتنا</a><a href="#about">عننا</a><a href="#contact">تواصل</a></div></details></div></header><section class="hero"><div class="wrap"><div class="hero-grid"><div><span class="eyebrow">مطعم</span><h1>مطعم النخلة</h1><p class="lead">مشويات على الفحم وأطباق شرقية بيتية، في مكان هادي يجمع العيلة وأصحابك.</p><div class="cta-row"><a class="btn btn-p" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%86%D8%AE%D9%84%D8%A9" target="_blank" rel="noopener" aria-label="كلّمنا على واتساب (رقم ديمو)"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6A8.5 8.5 0 016.9 19L3.5 20l1.1-3.4A8.5 8.5 0 1120.5 11.6z"/><path d="M9 9.4c0 3 2.5 5.5 5.5 5.5"/></svg> كلّمنا على واتساب</a><a class="btn btn-o" href="#services">شوف خدماتنا</a></div><div class="stats"><div><b>١٢+</b><span>سنة خبرة</span></div><div><b>٤٫٨</b><span>تقييم العملاء</span></div><div><b>٧ أيام</b><span>استقبال يومي</span></div></div></div><div><svg class="hero-art" viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label=""><defs><linearGradient id="grestaurant-al-nakhla" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B03A2E"/><stop offset="1" stop-color="#E1A93B"/></linearGradient></defs><circle cx="70%" cy="28%" r="30%" fill="url(#grestaurant-al-nakhla)"/><circle cx="30%" cy="74%" r="24%" fill="#E1A93B" opacity=".16"/><circle cx="70%" cy="28%" r="38%" fill="none" stroke="#B03A2E" stroke-width="1.2" opacity=".35"/><path d="M0 86% Q 30% 66% 62% 82% T 100% 76%" stroke="#B03A2E" stroke-width="2" fill="none" opacity=".4"/></svg></div></div></div></section><section class="sec" id="services"><div class="wrap"><div class="sec-head"><span class="eyebrow">خدماتنا</span><h2 class="h2">اللي بنقدمه</h2><p class="sub">كل خدمة بتتنفذ بفريق مسؤول ومعايير واضحة.</p></div><div class="svc-cards"><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v7a2 2 0 004 0V3M10 10v11M17 3c-1.4 1.6-2 3.2-2 5.2s.6 3.2 2 4.3V21"/></svg><h3>مشويات على الفحم</h3><p>كباب وكفتة وريش مشوية على الفحم بطلبك.</p></article><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v5a5 5 0 01-5 5H9a5 5 0 01-5-5z"/><path d="M16 9h2a3 3 0 010 6h-2"/></svg><h3>أطباق شرقية</h3><p>ملوخية وفتة ومحاشي بطعم البيت.</p></article><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.4 2.7-5.2 6-5.2s6 1.8 6 5.2"/><path d="M16 5.6a3 3 0 010 5.6"/></svg><h3>وجبات عائلية</h3><p>صواني كبيرة تكفي ٤ و٦ أفراد.</p></article><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4C10 4 4 9 4 16c0 2 1 4 1 4s2-1 4-1c7 0 11-6 11-15z"/><path d="M6 19c2-4 5-6 9-8"/></svg><h3>أطباق نباتية</h3><p>خضار مشوي وسلطات طازة يوميًا.</p></article><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16v-6H4z"/><path d="M6 14V9M12 14V9M18 14V9"/><path d="M12 5.5v2"/></svg><h3>حلويات شرقية</h3><p>أم علي وبسبوسة تعمل في المطعم.</p></article><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><h3>توصيل الطلبات</h3><p>توصيل داخل المدينة لحد باب البيت.</p></article></div></div></section><section class="sec" id="about"><div class="wrap about-grid"><div><div class="sec-head"><span class="eyebrow">عننا</span><h2 class="h2">مين إحنا</h2></div><p class="about-txt">بدأنا بمطبخ صغير وفكرة واحدة: أكل بيتي طازة يتقدّم باحترام. كل يوم بنختار اللحمة والخضار بنفسنا، والتحضير بيبدأ من الصبح عشان كل طبق يوصل سخن وطعمه زي ما لازم.</p></div><ul class="about-list"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>شيف متخصص</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>مكونات يومية</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>جلسات عائلية</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>تحضير سريع</span></li></ul></div></section><section class="sec"><div class="wrap"><div class="sec-head"><span class="eyebrow">لقطات</span><h2 class="h2">من جوه المكان</h2></div><div class="gal"><div class="tile" style="background:linear-gradient(150deg,var(--primary),var(--accent))"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v7a2 2 0 004 0V3M10 10v11M17 3c-1.4 1.6-2 3.2-2 5.2s.6 3.2 2 4.3V21"/></svg><b>مشويات على الفحم</b></div><div class="tile" style="background:radial-gradient(circle at 25% 20%,var(--accent),var(--primary))"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v5a5 5 0 01-5 5H9a5 5 0 01-5-5z"/><path d="M16 9h2a3 3 0 010 6h-2"/></svg><b>أطباق شرقية</b></div><div class="tile" style="background:linear-gradient(30deg,var(--primary),var(--accent))"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.4 2.7-5.2 6-5.2s6 1.8 6 5.2"/><path d="M16 5.6a3 3 0 010 5.6"/></svg><b>وجبات عائلية</b></div><div class="tile" style="background:linear-gradient(150deg,var(--primary),var(--accent))"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4C10 4 4 9 4 16c0 2 1 4 1 4s2-1 4-1c7 0 11-6 11-15z"/><path d="M6 19c2-4 5-6 9-8"/></svg><b>أطباق نباتية</b></div><div class="tile" style="background:radial-gradient(circle at 25% 20%,var(--accent),var(--primary))"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16v-6H4z"/><path d="M6 14V9M12 14V9M18 14V9"/><path d="M12 5.5v2"/></svg><b>حلويات شرقية</b></div><div class="tile" style="background:linear-gradient(30deg,var(--primary),var(--accent))"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><b>توصيل الطلبات</b></div></div><p class="gal-note">الصور توضيحية بألوان الهوية، مش صور حقيقية.</p></div></section><section class="sec"><div class="wrap"><div class="sec-head"><span class="eyebrow">آراء</span><h2 class="h2">بيقولوا عنّا إيه</h2><p class="sub">آراء تجريبية مكتوبة للعرض.</p></div><div class="testi"><figure class="quote"><p>«أحسن مشويات جربتها في المنطقة، والخدمة سريعة.»</p><figcaption class="who"><span class="av">م</span><span><b>محمود ع.</b><small>عميل</small></span></figcaption></figure><figure class="quote"><p>«طلبنا صينية عائلية وكانت كافية وفاضلة، والطعم زي البيت.»</p><figcaption class="who"><span class="av">س</span><span><b>سارة م.</b><small>عميلة</small></span></figcaption></figure><figure class="quote"><p>«المكان نضيف والجلسة بره مريحة جدًا بالليل.»</p><figcaption class="who"><span class="av">ك</span><span><b>كريم س.</b><small>عميل</small></span></figcaption></figure></div></div></section><section class="sec" id="contact"><div class="wrap contact-grid"><div><div class="sec-head"><span class="eyebrow">تواصل</span><h2 class="h2">تعالى نتكلم</h2></div><p class="sub">ابعت رسالة واتساب وهنرد عليك في أسرع وقت. الرقم ده رقم تجريبي للعرض بس.</p><div class="cta-row"><a class="btn btn-p" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%86%D8%AE%D9%84%D8%A9" target="_blank" rel="noopener" aria-label="كلّمنا على واتساب (رقم ديمو)"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6A8.5 8.5 0 016.9 19L3.5 20l1.1-3.4A8.5 8.5 0 1120.5 11.6z"/><path d="M9 9.4c0 3 2.5 5.5 5.5 5.5"/></svg> كلّمنا على واتساب</a><a class="btn btn-o" href="index.html">الرئيسية</a></div></div><ul class="info"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 10-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><div><b>العنوان</b><span>شارع النخيل، المنصورة، الدقهلية</span></div></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg><div><b>مواعيد العمل</b><span>يوميًا: ١٢ الضهر - ٢ بعد منتصف الليل · المطبخ بيقفل ١:٣٠ ص</span></div></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h3l2 5-2.4 1.5a11.5 11.5 0 006 6L16 13l5 2v3a2 2 0 01-2 2A16 16 0 014 6a2 2 0 012-3z"/></svg><div><b>واتساب (رقم ديمو)</b><span>0100 000 0000 — غير حقيقي</span></div></li></ul></div></section><footer class="ftr"><div class="wrap"><div class="ftr-in"><a class="brand" href="index.html"><span class="brand-mark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v7a2 2 0 004 0V3M10 10v11M17 3c-1.4 1.6-2 3.2-2 5.2s.6 3.2 2 4.3V21"/></svg></span><span class="brand-txt"><strong>مطعم النخلة</strong><small>مشويات ومأكولات شرقية</small></span></a><nav><a href="index.html">الرئيسية</a><a href="#services">خدماتنا</a><a href="#about">عننا</a><a href="#contact">تواصل</a></nav></div><p class="demo">موقع تجريبي (ديمو) — اسم النشاط والعنوان ورقم الواتساب كلهم وهميين، والصفحة معروضة كنموذج تصميم فقط. لا توجد أسعار أو بيانات حقيقية.</p></div></footer><div class="float"><a href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%86%D8%AE%D9%84%D8%A9" target="_blank" rel="noopener" aria-label="واتساب ديمو"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6A8.5 8.5 0 016.9 19L3.5 20l1.1-3.4A8.5 8.5 0 1120.5 11.6z"/><path d="M9 9.4c0 3 2.5 5.5 5.5 5.5"/></svg></a><b>واتساب ديمو</b></div>
+<body>
+
+<a class="skip" href="#menu">تخطَّ إلى المائدة</a>
+
+<div class="strip">
+  <div class="wrap strip__in">
+    <span class="strip__item"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c0-6 0-9 0-12"/><path d="M12 9c-2.6 0-4.6-1.6-5.4-4 2.8-.3 4.8 1 5.4 4Z"/><path d="M12 9c2.6 0 4.6-1.6 5.4-4-2.8-.3-4.8 1-5.4 4Z"/><path d="M12 13c-2.2 0-4-1.2-4.8-3.4 2.4-.3 4.2.8 4.8 3.4Z"/><path d="M12 13c2.2 0 4-1.2 4.8-3.4-2.4-.3-4.2.8-4.8 3.4Z"/></svg> مشويات على الفحم · المنصورة</span>
+    <a class="strip__link" href="https://wa.me/201000000000?text=%D8%AD%D8%AC%D8%B2%20%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9">حجز سريع <span aria-hidden="true">←</span></a>
+  </div>
+</div>
+
+<header class="head">
+  <div class="wrap head__in">
+    <a class="brand" href="#top">
+      <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M24 44V20" />
+        <path d="M24 20c-6 0-10-4-11-10 6-.6 10.4 3 11 10Z" />
+        <path d="M24 20c6 0 10-4 11-10-6-.6-10.4 3-11 10Z" />
+        <path d="M24 27c-4.6 0-8-2.6-9-7 4.8-.6 8.4 2.2 9 7Z" />
+        <path d="M24 27c4.6 0 8-2.6 9-7-4.8-.6-8.4 2.2-9 7Z" />
+        <path d="M24 34c-3.4 0-6-1.8-6.8-5 3.6-.4 6.2 1.6 6.8 5Z" />
+        <path d="M24 34c3.4 0 6-1.8 6.8-5-3.6-.4-6.2 1.6-6.8 5Z" />
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name">النخلة</span>
+        <span class="brand__sub">مشويات ومأكولات شرقية</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#menu">المائدة</a>
+      <a href="#story">الحكاية</a>
+      <a href="#gathering">اللمّة</a>
+      <a href="#visit">الزيارة</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero__in">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="rule"></span> مطعم عائلي · من سنة ٢٠١٢</p>
+        <h1 class="hero__title">على الفحم،<br><span class="hero__title-soft">وبالهداوة.</span></h1>
+        <p class="hero__lede">مشويات تتشوى قدامك على الفحم، وأطباق بيتية بتبدأ تحضيرها من الصبح. جلسة بره تحت النخل، ومكان يكفي العيلة كلها.</p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="https://wa.me/201000000000?text=%D8%AD%D8%AC%D8%B2%20%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9">
+            <svg class="btn__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-4A7.8 7.8 0 1 1 9 18.6l-4.5.9Z"/><path d="M9 9.5c.4 2.6 2.9 5 5.5 5.4"/></svg>
+            احجز طاولة على واتساب
+          </a>
+          <a class="btn btn--ghost" href="#menu">شوف المائدة</a>
+        </div>
+      </div>
+
+      <figure class="hero__art">
+        <svg class="grill" viewBox="0 0 420 540" role="img" aria-label="رسم خطي لشواية فحم وأسياخ كباب ودخان متصاعد">
+          <defs>
+            <radialGradient id="emberGlow" cx="50%" cy="82%" r="58%">
+              <stop offset="0" stop-color="#c9a24a" stop-opacity=".6"/>
+              <stop offset="52%" stop-color="#b04b27" stop-opacity=".22"/>
+              <stop offset="100%" stop-color="#b04b27" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="smokeGrad" x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0" stop-color="#3a2a1e" stop-opacity=".45"/>
+              <stop offset="100%" stop-color="#3a2a1e" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+
+          <path class="arch" d="M28 534V205a182 182 0 0 1 364 0v329"/>
+
+          <g class="fronds">
+            <path d="M30 168c52-14 96 4 124 46"/>
+            <path d="M30 150c44-30 92-26 126 6"/>
+            <path d="M34 132c16-40 54-58 96-52"/>
+          </g>
+
+          <ellipse class="glow" cx="210" cy="452" rx="152" ry="88" fill="url(#emberGlow)"/>
+
+          <g class="smoke">
+            <path d="M152 330c-22-30 20-42 4-72s18-46 6-72" stroke-width="3.2"/>
+            <path d="M210 318c-26-34 24-46 6-80s20-50 6-78" stroke-width="3.8"/>
+            <path d="M268 330c-22-30 20-42 4-72s18-46 6-72" stroke-width="3.2"/>
+          </g>
+
+          <g class="skewers">
+            <g class="skewer">
+              <path class="stick" d="M56 352 366 334"/>
+              <rect x="104" y="331" width="30" height="24" rx="4" transform="rotate(-3 119 343)"/>
+              <rect x="156" y="328" width="30" height="24" rx="4" transform="rotate(-3 171 340)"/>
+              <rect x="208" y="325" width="30" height="24" rx="4" transform="rotate(-3 223 337)"/>
+              <rect x="260" y="322" width="30" height="24" rx="4" transform="rotate(-3 275 334)"/>
+            </g>
+            <g class="skewer skewer--2">
+              <path class="stick" d="M66 372 358 354"/>
+              <rect x="112" y="351" width="30" height="24" rx="4" transform="rotate(-3 127 363)"/>
+              <rect x="164" y="348" width="30" height="24" rx="4" transform="rotate(-3 179 360)"/>
+              <rect x="216" y="345" width="30" height="24" rx="4" transform="rotate(-3 231 357)"/>
+              <rect x="268" y="342" width="30" height="24" rx="4" transform="rotate(-3 283 354)"/>
+            </g>
+          </g>
+
+          <rect class="coal-bed" x="86" y="400" width="248" height="42" rx="4"/>
+
+          <g class="coals">
+            <rect x="96" y="418" width="22" height="12" rx="5"/>
+            <rect x="128" y="424" width="26" height="12" rx="5"/>
+            <rect x="166" y="416" width="20" height="12" rx="5"/>
+            <rect x="196" y="425" width="28" height="12" rx="5"/>
+            <rect x="236" y="417" width="22" height="12" rx="5"/>
+            <rect x="268" y="424" width="26" height="12" rx="5"/>
+            <rect x="304" y="418" width="20" height="12" rx="5"/>
+          </g>
+
+          <g class="grill-box">
+            <path class="rail" d="M70 392h280"/>
+            <path class="bars" d="M92 394v52M118 394v52M144 394v52M170 394v52M196 394v52M222 394v52M248 394v52M274 394v52M300 394v52M326 394v52"/>
+            <path class="rail" d="M84 446h252"/>
+            <path class="side" d="M70 392 84 446M350 392 336 446"/>
+            <path class="legs" d="M96 446 86 514M324 446 334 514"/>
+            <path class="stretcher" d="M90 492h240"/>
+          </g>
+
+          <path class="ember" d="M112 528h196"/>
+        </svg>
+        <figcaption class="hero__cap">شواية الفحم في نص الصالة — كل طبق بيتشوى على طول.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">المائدة</h2>
+        <p class="sec-note">الأطباق الأساسية اللي بنعملها كل يوم. الباقي بيتغيّر حسب السوق والطلب.</p>
+      </div>
+
+      <div class="dishes">
+        <ul class="dishes__col">
+          <li class="dish">
+            <div class="dish__row"><span class="dish__name">كباب النخلة</span><span class="dots" aria-hidden="true"></span><span class="tag">توقيع المطعم</span></div>
+            <p class="dish__desc">لحمة مفرومة بالدهن البلدي، بتتشوى على الفحم وتتقدّم سخنة.</p>
+          </li>
+          <li class="dish">
+            <div class="dish__row"><span class="dish__name">ريش ضاني</span><span class="dots" aria-hidden="true"></span></div>
+            <p class="dish__desc">نار هادية ومقلّبة كل شوية لحد ما تطرى من غير ما تنشف.</p>
+          </li>
+          <li class="dish">
+            <div class="dish__row"><span class="dish__name">كفتة مشوية</span><span class="dots" aria-hidden="true"></span></div>
+            <p class="dish__desc">بهارات المطعم، ومعاها طحينة وسمّاق وسلطة خضراء.</p>
+          </li>
+          <li class="dish">
+            <div class="dish__row"><span class="dish__name">فراخ مشوية</span><span class="dots" aria-hidden="true"></span></div>
+            <p class="dish__desc">متتبّلة ليلة كاملة بالزبادي والليمون قبل ما تقرب على الفحم.</p>
+          </li>
+          <li class="dish">
+            <div class="dish__row"><span class="dish__name">حمام محشي</span><span class="dots" aria-hidden="true"></span><span class="tag tag--soft">بالطلب</span></div>
+            <p class="dish__desc">محشي رز بالكبد والبهارات، للمناسبات واللمّات الكبيرة.</p>
+          </li>
+        </ul>
+
+        <ul class="dishes__col">
+          <li class="dish">
+            <div class="dish__row"><span class="dish__name">فتة لحمة</span><span class="dots" aria-hidden="true"></span></div>
+            <p class="dish__desc">رز وأرغفة محمّصة ولبن بالثوم، بتتجمّع في الطبق على طول.</p>
+          </li>
+          <li class="dish">
+            <div class="dish__row"><span class="dish__name">ملوخية بالدجاج</span><span class="dots" aria-hidden="true"></span></div>
+            <p class="dish__desc">ملوخية مفرومة بالسكين مش بالخلاط، وطشة ثوم على الآخر.</p>
+          </li>
+          <li class="dish">
+            <div class="dish__row"><span class="dish__name">محاشي مشكلة</span><span class="dots" aria-hidden="true"></span></div>
+            <p class="dish__desc">ورق عنب وكوسة وباذنجان، محشيين رز بالشبت والبقدونس.</p>
+          </li>
+          <li class="dish">
+            <div class="dish__row"><span class="dish__name">أم علي</span><span class="dots" aria-hidden="true"></span></div>
+            <p class="dish__desc">بتتحمّر في الطلب، بالمكسرات ولبن والقشطة على الوش.</p>
+          </li>
+          <li class="dish">
+            <div class="dish__row"><span class="dish__name">بسبوسة بالقشطة</span><span class="dots" aria-hidden="true"></span></div>
+            <p class="dish__desc">تتقدّم سخنة من الفرن، بالسمن البلدي وشربات خفيف.</p>
+          </li>
+        </ul>
+      </div>
+
+      <p class="menu__foot">
+        <svg class="ico ico--gold" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg>
+        الأسعار والطلبات على الواتساب، وبنقول السعر قبل ما الطلب يتعمل.
+      </p>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="wrap story__in">
+      <figure class="story__art">
+        <svg viewBox="0 0 320 420" role="img" aria-label="رسم خطي لفانوس ونخلة وأطباق على مفرش">
+          <defs>
+            <pattern id="cloth" width="12" height="12" patternUnits="userSpaceOnUse">
+              <path d="M0 6h12M6 0v12" stroke="currentColor" stroke-width=".7" opacity=".3"/>
+            </pattern>
+          </defs>
+          <path class="line" d="M16 404h288"/>
+          <path class="fill-cloth" d="M40 404V300h240v104" fill="url(#cloth)"/>
+          <path class="line" d="M40 300h240"/>
+
+          <!-- plate + dome -->
+          <ellipse class="line" cx="160" cy="300" rx="72" ry="12"/>
+          <path class="line" d="M96 296a64 64 0 0 1 128 0"/>
+          <path class="line" d="M160 232v-14"/>
+          <circle class="line" cx="160" cy="212" r="6"/>
+
+          <!-- lantern -->
+          <g class="lantern">
+            <path class="line" d="M268 88v22"/>
+            <path class="line" d="M252 110h32l-6 12h-20Z"/>
+            <path class="line" d="M252 122h32v58h-32Z"/>
+            <path class="line" d="M246 180h44l-6 12h-32Z"/>
+            <path class="line" d="M268 192v16"/>
+            <path class="line thin" d="M262 134v40M274 134v40"/>
+          </g>
+
+          <!-- palm frond -->
+          <g class="frond">
+            <path class="line" d="M52 292c-6-40 6-74 34-100"/>
+            <path class="line thin" d="M60 262c-10-2-18-8-22-18M64 244c-10-3-17-10-20-20M70 226c-9-4-15-12-17-22M78 210c-8-5-12-14-13-24"/>
+            <path class="line thin" d="M62 258c10-4 16-12 18-22M68 240c10-5 15-14 16-24M76 222c9-6 13-15 13-25"/>
+          </g>
+        </svg>
+      </figure>
+
+      <div class="story__copy">
+        <p class="eyebrow"><span class="rule"></span> الحكاية</p>
+        <h2 class="sec-title">مطبخ صغير، وفكرة واحدة</h2>
+        <p>بدأنا بمطبخ على ناصية الشارع، وفكرة واحدة: أكل بيتي طازة يتقدّم باحترام. كل يوم بنختار اللحمة والخضار بنفسنا من السوق، والتحضير بيبدأ من الصبح بدري.</p>
+        <p>الفحم عندنا مش تفصيلة شكل، هو اللي بيدي الطعم. عشان كده الشواية في نص الصالة، وأي حد داخل يشوف طلبه بيتشوى قدامه.</p>
+        <blockquote class="pull">«الفحم مش تفصيلة، هو الطعم كله.»</blockquote>
+        <ul class="chips">
+          <li>تحضير يومي</li>
+          <li>شيف مسؤول</li>
+          <li>جلسة عائلية</li>
+          <li>توصيل داخل المدينة</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="gathering" id="gathering">
+    <div class="wrap">
+      <div class="sec-head sec-head--center">
+        <h2 class="sec-title">اللمّة</h2>
+        <p class="sec-note">صواني تكفي العيلة. بتتجهّز بالطلب قبلها بيوم لو العدد كبير.</p>
+      </div>
+      <div class="platters">
+        <article class="platter">
+          <span class="platter__num">أربعة</span>
+          <span class="platter__unit">أفراد</span>
+          <h3 class="platter__title">لمّة صغيرة</h3>
+          <p class="platter__desc">مشكل مشويات، مقبلتين، رز، وسلطات.</p>
+        </article>
+        <article class="platter platter--mid">
+          <span class="platter__num">ستة</span>
+          <span class="platter__unit">أفراد</span>
+          <h3 class="platter__title">لمّة وسط</h3>
+          <p class="platter__desc">مشويات مشكلة، محاشي، رز، وسلطات، وحلو.</p>
+        </article>
+        <article class="platter">
+          <span class="platter__num">عشرة</span>
+          <span class="platter__unit">أفراد</span>
+          <h3 class="platter__title">لمّة كبيرة</h3>
+          <p class="platter__desc">صينية كبيرة، محاشي، مقبلات، وحلو بيتهيّأ بالطلب.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap visit__in">
+      <div class="visit__card">
+        <p class="eyebrow"><span class="rule"></span> الزيارة</p>
+        <h2 class="sec-title">تعالى نتقابل</h2>
+        <p class="visit__addr">شارع النخيل، المنصورة، الدقهلية</p>
+        <a class="btn btn--solid" href="https://wa.me/201000000000?text=%D8%AD%D8%AC%D8%B2%20%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9">
+          <svg class="btn__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-4A7.8 7.8 0 1 1 9 18.6l-4.5.9Z"/><path d="M9 9.5c.4 2.6 2.9 5 5.5 5.4"/></svg>
+          احجز على واتساب
+        </a>
+        <p class="visit__hint">رقم تجريبي للعرض: <span dir="ltr">0100 000 0000</span></p>
+      </div>
+
+      <table class="hours">
+        <caption>مواعيد العمل</caption>
+        <tbody>
+          <tr><th scope="row">السبت – الخميس</th><td>١٢ الظهر — ٢ بعد منتصف الليل</td></tr>
+          <tr><th scope="row">الجمعة</th><td>٢ العصر — ٢ بعد منتصف الليل</td></tr>
+          <tr><th scope="row">المطبخ</th><td>بيقفل ١:٣٠ ص</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <span class="foot__name">النخلة</span>
+      <p>مشويات على الفحم وأطباق شرقية، في المنصورة.</p>
+    </div>
+    <nav class="foot__col" aria-label="روابط سريعة">
+      <h3>روابط</h3>
+      <a href="#menu">المائدة</a>
+      <a href="#story">الحكاية</a>
+      <a href="#gathering">اللمّة</a>
+      <a href="#visit">الزيارة</a>
+    </nav>
+    <div class="foot__col">
+      <h3>تواصل</h3>
+      <a href="https://wa.me/201000000000">واتساب (ديمو)</a>
+      <p>شارع النخيل، المنصورة</p>
+      <p>يوميًا من ١٢ الظهر</p>
+    </div>
+  </div>
+  <div class="wrap foot__legal">
+    <p class="studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg> نموذج تصميم — من سلسلة نماذج الأنشطة المحلية</p>
+    <p>موقع تجريبي (ديمو) — الاسم والعنوان ورقم الواتساب وهميين، والصفحة معروضة كنموذج تصميم فقط. لا توجد أسعار أو بيانات حقيقية.</p>
+  </div>
+</footer>
+
+<a class="mobile-cta" href="https://wa.me/201000000000?text=%D8%AD%D8%AC%D8%B2%20%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9">
+  <svg class="btn__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-4A7.8 7.8 0 1 1 9 18.6l-4.5.9Z"/><path d="M9 9.5c.4 2.6 2.9 5 5.5 5.4"/></svg>
+  احجز طاولة
+</a>
+
 </body>
 </html>

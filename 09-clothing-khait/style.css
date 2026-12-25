@@ -1,0 +1,213 @@
+/* ===== خيط للأزياء — اتجاه: أنيق ومساحة فاضية (Almarai light + Amiri، عاجي + حبر) ===== */
+
+:root{
+  --bone:#f4f1ea;
+  --bone-2:#eae5da;
+  --ink:#14110f;
+  --ink-soft:#2a2521;
+  --tobacco:#7a5b45;
+  --muted:#8b8378;
+  --line:#dcd5c7;
+  --line-dark:#b9b0a0;
+  --sans:"Almarai",system-ui,sans-serif;
+  --serif:"Amiri",Georgia,serif;
+  --pad:clamp(1.2rem,6vw,4rem);
+  --ease:cubic-bezier(.2,.7,.3,1);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bone);color:var(--ink);
+  font-family:var(--sans);font-weight:300;font-size:1rem;line-height:1.95;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+p{margin:0 0 1rem}
+h1,h2,h3{margin:0;font-weight:300;line-height:1.3}
+svg{display:block;max-width:100%}
+:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+
+.wrap{width:100%;max-width:1240px;margin-inline:auto;padding-inline:var(--pad)}
+
+/* ---------- الهيدر ---------- */
+.top{border-bottom:1px solid var(--line)}
+.top__in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.15rem}
+.wordmark{display:flex;align-items:baseline;gap:.6rem}
+.wordmark__ar{font-size:1.35rem;font-weight:400;letter-spacing:0}
+.wordmark__lat{font-size:.6rem;letter-spacing:.34em;color:var(--muted)}
+.nav{display:none;gap:1.8rem;font-size:.82rem;color:var(--ink-soft)}
+.nav a{position:relative;padding-block:.2rem}
+.nav a::after{
+  content:"";position:absolute;inset-inline:0;bottom:0;height:1px;background:var(--ink);
+  transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease);
+}
+.nav a:hover::after{transform:scaleX(1)}
+
+/* ---------- الهيرو ---------- */
+.hero{padding-block:clamp(2.2rem,7vw,3.6rem) clamp(1.6rem,4vw,2.4rem)}
+.kicker{font-size:.72rem;letter-spacing:.02em;color:var(--muted);margin:0 0 1.6rem}
+.hero h1{
+  font-size:clamp(2.5rem,10.5vw,5.6rem);
+  line-height:1.16;
+  letter-spacing:-.015em;
+  font-weight:300;
+  margin:0 0 clamp(1.6rem,5vw,2.6rem);
+}
+.hero h1 span{color:var(--tobacco)}
+
+.rack{margin:0;border:1px solid var(--line);padding:clamp(1rem,4vw,2.2rem)}
+.rack svg{width:100%;height:clamp(180px,50vw,240px);color:var(--ink)}
+.rack .ln{fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.rack .thin{opacity:.45;stroke-width:1}
+.rack figcaption{
+  margin-top:1rem;font-size:.72rem;color:var(--muted);
+  border-top:1px solid var(--line);padding-top:.7rem;
+}
+
+/* ---------- عناوين ---------- */
+h2{font-size:clamp(1.5rem,5.4vw,2.2rem);letter-spacing:-.01em}
+.sec-head{display:grid;gap:.4rem;margin-bottom:clamp(1.4rem,4vw,2.2rem)}
+.sec-head p{color:var(--muted);font-size:.88rem;margin:0;max-width:42ch}
+
+/* ---------- التشكيلة ---------- */
+.collection{padding-block:clamp(2.4rem,8vw,4.5rem)}
+.panels{display:grid;gap:1.6rem}
+.panel{display:grid;gap:.5rem;position:relative}
+.panel__idx{
+  font-size:.68rem;letter-spacing:.2em;color:var(--muted);
+}
+.panel__art{
+  aspect-ratio:3/4;border:1px solid var(--line);
+  transition:background-color .5s var(--ease),border-color .5s var(--ease);
+}
+.panel__art--stripe{
+  background-image:repeating-linear-gradient(90deg,rgba(20,17,15,.55) 0 1px,transparent 1px 10px);
+  background-color:var(--bone);
+}
+.panel__art--weave{
+  background-image:
+    repeating-linear-gradient(45deg,rgba(20,17,15,.4) 0 1px,transparent 1px 9px),
+    repeating-linear-gradient(-45deg,rgba(20,17,15,.4) 0 1px,transparent 1px 9px);
+  background-color:var(--bone);
+}
+.panel__art--dot{
+  background-image:radial-gradient(rgba(20,17,15,.55) 1.1px,transparent 1.1px);
+  background-size:14px 14px;
+  background-color:var(--bone);
+}
+.panel h3{font-size:1.05rem;margin-top:.3rem;font-weight:400}
+.panel p{margin:0;color:var(--muted);font-size:.86rem}
+.panel:hover .panel__art{border-color:var(--line-dark);background-color:var(--bone-2)}
+
+/* ---------- الخامة ---------- */
+.fabric{background:var(--bone-2);padding-block:clamp(2.4rem,8vw,4.5rem)}
+.fabric__in{display:grid;gap:2rem}
+.fabric__copy p{color:var(--ink-soft);font-size:.95rem;max-width:34ch;margin:.8rem 0 1.4rem}
+.notes{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.notes li{
+  display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:baseline;
+  font-size:.9rem;padding-bottom:.6rem;border-bottom:1px solid var(--line);
+}
+.notes span{font-size:.66rem;letter-spacing:.14em;color:var(--tobacco)}
+
+.swatches{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.swatch{display:grid;gap:.5rem}
+.swatch__art{
+  display:block;aspect-ratio:1/1;border:1px solid var(--line);
+  transition:transform .5s var(--ease),border-color .5s var(--ease);
+}
+.swatch__art--linen{
+  background-image:
+    repeating-linear-gradient(0deg,rgba(20,17,15,.22) 0 1px,transparent 1px 4px),
+    repeating-linear-gradient(90deg,rgba(20,17,15,.22) 0 1px,transparent 1px 4px);
+}
+.swatch__art--cotton{
+  background-image:repeating-linear-gradient(90deg,rgba(20,17,15,.14) 0 1px,transparent 1px 6px);
+}
+.swatch__art--wool{
+  background-image:
+    radial-gradient(rgba(20,17,15,.35) 1px,transparent 1px),
+    radial-gradient(rgba(20,17,15,.2) 1px,transparent 1px);
+  background-size:8px 8px,11px 11px;
+  background-position:0 0,4px 5px;
+}
+.swatch__art--silk{
+  background-image:repeating-linear-gradient(135deg,rgba(20,17,15,.1) 0 2px,transparent 2px 12px);
+}
+.swatch__name{font-size:.78rem;color:var(--muted)}
+.swatch:hover .swatch__art{transform:translateY(-3px);border-color:var(--line-dark)}
+
+/* ---------- المقاسات ---------- */
+.sizes{padding-block:clamp(2.4rem,8vw,4.5rem)}
+.size-table{width:100%;border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums}
+.size-table th,.size-table td{padding:.85rem 0;border-bottom:1px solid var(--line);text-align:start;font-weight:300}
+.size-table thead th{
+  font-size:.7rem;letter-spacing:.12em;color:var(--muted);
+  border-bottom:1px solid var(--line-dark);
+}
+.size-table tbody th{font-weight:400}
+.size-table tbody td{color:var(--ink-soft)}
+.size-table tbody tr:hover td,.size-table tbody tr:hover th{color:var(--tobacco)}
+.sizes__note{font-size:.78rem;color:var(--muted);margin-top:1rem}
+
+/* ---------- الزيارة ---------- */
+.visit{padding-block:clamp(2rem,6vw,3.5rem) clamp(2.6rem,8vw,4.5rem);border-top:1px solid var(--line)}
+.visit__in{display:grid;gap:1.6rem}
+.visit__addr{font-size:1rem;margin:.6rem 0 .2rem}
+.visit__hours{font-size:.88rem;color:var(--muted);margin:0}
+.link-cta{
+  display:inline-flex;align-items:center;gap:.7rem;
+  font-size:.92rem;padding-bottom:.4rem;border-bottom:1px solid var(--ink);
+  transition:gap .4s var(--ease),color .4s var(--ease),border-color .4s var(--ease);
+}
+.link-cta svg{width:1.1rem;height:1.1rem;fill:none;stroke:currentColor;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
+.link-cta:hover{gap:1.1rem;color:var(--tobacco);border-color:var(--tobacco)}
+.tiny{font-size:.72rem;color:var(--muted);margin-top:1.1rem}
+
+/* ---------- الفوتر ---------- */
+.foot{border-top:1px solid var(--line);padding-block:2rem 2.4rem}
+.foot__in{display:grid;gap:.6rem}
+.foot__mark{font-size:1.1rem;letter-spacing:.02em}
+.foot__line{font-size:.8rem;color:var(--muted);margin:0}
+.foot__legal{font-size:.68rem;line-height:1.9;color:var(--line-dark);margin:.8rem 0 0;max-width:44rem}
+
+/* ---------- الشاشات الكبيرة ---------- */
+@media (min-width:760px){
+  .nav{display:flex}
+  .panels{grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .fabric__in{grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+  .swatches{grid-template-columns:1fr 1fr;gap:1rem}
+  .visit__in{grid-template-columns:1fr auto;align-items:end;gap:3rem}
+  .foot__in{grid-template-columns:auto 1fr;align-items:baseline;gap:2rem}
+  .foot__legal{grid-column:1/-1}
+}
+
+@media (min-width:1024px){
+  .hero{padding-block:5rem 4rem}
+  .hero h1{font-size:clamp(4.4rem,6.4vw,6rem)}
+  .panel__art{aspect-ratio:4/5}
+  .rack svg{height:auto;max-height:420px}
+}
+
+/* ---------- بصمة السلسلة (موحدة في الخمسة) ---------- */
+.studio{
+  display:flex;align-items:center;gap:.5rem;
+  margin:1.6rem 0 0;padding-top:.9rem;
+  border-top:1px solid var(--line);
+  font-size:.7rem;letter-spacing:.01em;color:var(--muted);
+}
+.studio svg{width:.85rem;height:.85rem;fill:currentColor;opacity:.65}
+.foot__in .studio{grid-column:1/-1;margin-top:1.2rem}
+
+/* ---------- حركة ---------- */
+@media (prefers-reduced-motion:no-preference){
+  .kicker,.hero h1{animation:rise 1s var(--ease) both}
+  .hero h1{animation-delay:.06s}
+  .rack{animation:rise 1.1s .18s var(--ease) both}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .panel:hover .panel__art--stripe{background-position:0 -10px}
+  .panel:hover .panel__art--weave{background-position:4px 4px}
+  .panel:hover .panel__art--dot{background-position:0 -7px}
+  .panel__art{transition:background-color .5s var(--ease),border-color .5s var(--ease),background-position .8s var(--ease)}
+}
